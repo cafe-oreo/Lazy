@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+.vscode/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Virtual env
+venv/
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/*
+!data/.gitkeep
+
+# Other dirs
+archive/
+img/
+
+# Large files
+*.npz
+*.bin
+*.ckpt
+
+# Logs and temp
+*.log
+*.tmp
+*.out
